@@ -2,7 +2,7 @@
 
 We implemented [coturn](https://github.com/coturn/coturn) as our STUN/TURN server.  Our implementation uses Coturn 4.5.2r3 from the [Debian Sid repository](https://packages.debian.org/sid/coturn), though it was installed on an Ubuntu Server.  This was done as it is the only packaged deb of Coturn [with built in haproxy support](https://github.com/coturn/coturn/commit/ace903fd070c32a8c84e370775f718dc8038b5e9#diff-60dbf195108d10da17b29f605dda90236e8a7158a14456999add93d41ace8c68) for tunneling connections through a single port, though our testing never made this work.  The version in the Ubuntu repository should be fine, however we did not explicitly test with it.
 
-Each configuration parameter is well defined in the /etc/turnserver.conf file.  Our resultant configuration of our turnserver.conf file is the following, please refer to the actual config file for descriptions of each parameter:
+Each configuration parameter is well defined in the [/etc/turnserver.conf](https://github.com/coturn/coturn/blob/master/examples/etc/turnserver.conf) file.  Our resultant configuration of our turnserver.conf file is the following, please refer to the actual config file for descriptions of each parameter:
 
 ```
 listening-port=3478 # Default
