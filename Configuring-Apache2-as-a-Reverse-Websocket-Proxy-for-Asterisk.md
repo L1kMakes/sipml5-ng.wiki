@@ -18,7 +18,7 @@ Listen 80
 </IfModule>
 ```
 
-Create a new apache site, we called ours phone-proxy, by creating a file located at /etc/apache2/sites-available/phone-proxy.conf and adapt the below code as the contents of the file.  Typically Asterisk listens for websocket connections on port 8089, so we will be proxying to that:
+Create a new apache site, for example "phone-proxy", by creating a file located at /etc/apache2/sites-available/phone-proxy.conf and adapt the below code as the contents of the file.  Typically Asterisk listens for websocket connections on port 8089, so we will be proxying to that:
 
 ```
 <VirtualHost *:8888>
