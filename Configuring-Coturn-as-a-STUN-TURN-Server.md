@@ -36,6 +36,7 @@ There are several potential gotchas which we encountered and need to be addresse
 2. The SSL certificate and keyfile will not be accessible to the turnserver user.  We recommend creating a "ssl-cert" group, changing ownership of /etc/ssl/private and all files within to "root:ssl-cert", ensuring the permissions on that folder are 710, ensure the permissions on private keys inside that folder are 640, and lastly making sure that the turnserver user is a member of the ssl-cert group.
 3. In order to log to a dedicated location, create a directory at /var/log/turnserver, grant ownership to turnserver:turnserver, and set permissions to 755.
 4. Several ports must be forwarded to turn server for it to be accessible from outside the LAN.  The entire UDP port range configured above must be forwarded to the server, and the tls-listening-port defined in the config.
+5. If you are using a firewall like iptables or ufw, you will need to allow all ports you have selected.
 
 Lastly, you will need to use the "turnadmin" utility to create your turnuser/turnpass in the database, and to create an administrator user for logging in to the web-admin console.  The commands are prototyped below, the first command will create the admin password and the second will create the normal user.  You can use the same username/password defined in the config file above:
 
