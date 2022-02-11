@@ -41,5 +41,5 @@ Lastly, you will need to use the "turnadmin" utility to create your turnuser/tur
 
 ```
 turnadmin -A -u << Turn Admin Username >> -p << Turn Admin User Password >> --db /var/turnserver/turndb
-turnadmin -a -u << Turn Username >> -p << Turn User Password >> -r asterisk
+turnadmin -a -u << Turn Username >> -p << Turn User Password >> -r << Realm >>
 ```
